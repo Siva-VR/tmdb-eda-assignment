@@ -1,0 +1,1 @@
+A Python and pandas EDA project that pulls movie data from the TMDB API, stores it in SQLite, and analyzes it.
